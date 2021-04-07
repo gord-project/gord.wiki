@@ -1,0 +1,1 @@
+Credits to [cordless](https://github.com/Bios-Marcel/cordless) for the wiki.
