@@ -1,0 +1,3 @@
+# How to start the application
+
+It is a terminal application. Therefore you need to open a [terminal emulator](https://en.wikipedia.org/wiki/Terminal_emulator) and launch the executable by typing its name. In our case, this would most likely be `gord`. If the executable can be found, it'll be started. If it can't be found, that's probably because it isn't on your `PATH`. This is an environment variable that references all folders, that your system searches through when you pass an executable name that isn't an absolute path.
